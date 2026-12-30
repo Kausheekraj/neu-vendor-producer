@@ -27,3 +27,6 @@ It forms the producer component of the Vendor-Neutral DevOps & CI/CD Portability
 ## Project Status
 
 Under development.
+## Development
+
+Development instructions and build procedures will be documented as the project evolves.
