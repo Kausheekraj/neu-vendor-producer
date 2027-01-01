@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "Producer"
+version = "0.1.2"
+description =  "A simple python library for demonstrating vendor-neutral pipeline distribution"
+requires-python = ">=3.11"
+dependencies = [
+  "rich>=13.0"
+]
+[project.optional-dependencies]
+dev = [
+ "build",
+ "pytest"
+]
+[tool.setuptools]
+package-dir = { "" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
